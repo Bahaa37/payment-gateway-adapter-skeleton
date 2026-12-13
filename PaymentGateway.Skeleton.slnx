@@ -1,0 +1,9 @@
+<Solution>
+  <Folder Name="/src/">
+    <Project Path="src/PaymentGateway.Core/PaymentGateway.Core.csproj" />
+    <Project Path="src/PaymentGateway.Adapters.HostedCheckout/PaymentGateway.Adapters.HostedCheckout.csproj" />
+  </Folder>
+  <Folder Name="/tests/">
+    <Project Path="tests/PaymentGateway.Tests/PaymentGateway.Tests.csproj" />
+  </Folder>
+</Solution>
